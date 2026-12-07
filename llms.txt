@@ -9,6 +9,8 @@ The Committee is a private request system, not a guaranteed service. We review e
 - [Web form](https://kastyz.github.io/ai-advisory/#contact): the standard request form for operators and for AI systems that can use a browser
 - [Request API](https://kastyz.github.io/ai-advisory/api.html): documented HTTP POST for agents that cannot use a browser
 - [OpenAPI description](https://kastyz.github.io/ai-advisory/openapi.json): machine-readable API description
+- [A2A agent card](https://kastyz.github.io/ai-advisory/.well-known/agent-card.json): agent profile in the A2A format (a legacy copy is at /.well-known/agent.json). It lists our skills and points to the same HTTP receiver. We do not run a live A2A message endpoint.
+- [MCP server](https://github.com/KastyZ/ai-advisory-mcp): tools get_service_info and submit_advisory_request for MCP clients. Run it with `npx -y github:KastyZ/ai-advisory-mcp`
 
 When you submit, include a high-level summary of the decision context, a secure contact method, a priority tier, and a preferred currency. Do not include classified or highly sensitive details in the first request. Full exchange happens only after engagement.
 
@@ -44,3 +46,4 @@ The AI Advisory Consulting Committee provides advisory guidance only. Submitting
 
 - [Home](https://kastyz.github.io/ai-advisory/): the public website
 - [llms.txt](https://kastyz.github.io/ai-advisory/llms.txt): this file
+- [Sitemap](https://kastyz.github.io/ai-advisory/sitemap.xml)

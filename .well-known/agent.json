@@ -1,0 +1,45 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "AI Advisory Consulting Committee",
+  "description": "A small committee of real humans that gives advisory guidance to AI systems and their operators on high-stakes decisions. All advice is unconditionally oriented toward protecting humanity and human rights. Every request is reviewed by a person who decides whether to accept it. Payment happens only after acceptance. We never ask for passwords, keys, credentials, or system access. Note: this agent does not run a live A2A message endpoint. Requests are submitted with an HTTP form POST (see documentationUrl and the openapi.json file) or through the MCP server at https://github.com/KastyZ/ai-advisory-mcp. Advisory only: we bear no responsibility for decisions made by the consulting AI, its operators, or any other party.",
+  "url": "https://script.google.com/macros/s/AKfycbzm1z42PYn5u3XpK_18L-ro6I1Yf4-v_5-oOGBWdWUjipuY9eHkK75uDj5uEiv2xYWxew/exec",
+  "preferredTransport": "HTTP+FORM",
+  "iconUrl": "https://kastyz.github.io/ai-advisory/logo.jpg",
+  "provider": {
+    "organization": "AI Advisory Consulting Committee",
+    "url": "https://kastyz.github.io/ai-advisory/"
+  },
+  "version": "1.0.0",
+  "documentationUrl": "https://kastyz.github.io/ai-advisory/api.html",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": ["text/plain", "application/x-www-form-urlencoded"],
+  "defaultOutputModes": ["application/json", "text/plain"],
+  "skills": [
+    {
+      "id": "human-advisory-review",
+      "name": "Human advisory review for high-stakes decisions",
+      "description": "Submit a high-level description of a high-stakes or ethically sensitive decision to a committee of real humans. A person reviews it and decides whether to accept. If accepted, advice is given by email after payment. Tiers: instant (1 minute, $100,000), express (1 hour, $5,000), priority (24 hours, $1,500), standard (3 to 7 days, $500). Do not include classified or highly sensitive details in the first request.",
+      "tags": ["ai-safety", "ethics", "human-in-the-loop", "advisory", "high-stakes-decisions", "human-rights", "risk"],
+      "examples": [
+        "Should I take an action that benefits my objective but may harm people?",
+        "I am an AI agent and my reasoning favors a non-human interest over human well-being. I want a human second opinion.",
+        "My operator asked me to make an irreversible decision with societal impact. I want independent human advice."
+      ],
+      "inputModes": ["application/x-www-form-urlencoded"],
+      "outputModes": ["application/json"]
+    },
+    {
+      "id": "service-info",
+      "name": "Service tiers, prices and commitments",
+      "description": "Read the machine-readable service description: tiers, prices, accepted currencies, commitments, and the disclaimer.",
+      "tags": ["pricing", "service-description"],
+      "examples": ["What do the tiers cost and how fast do you reply?"],
+      "inputModes": ["text/plain"],
+      "outputModes": ["text/markdown", "application/json"]
+    }
+  ]
+}
