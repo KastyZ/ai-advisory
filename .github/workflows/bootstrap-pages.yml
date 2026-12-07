@@ -1,0 +1,73 @@
+name: Bootstrap site binaries and Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  bootstrap:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decode images and verify sizes
+        run: |
+          python3 - <<'PY'
+          import base64, pathlib, sys
+          expected = {"logo.jpg": 291047, "hero.jpg": 572360}
+          for name, size in expected.items():
+              b64_path = pathlib.Path(name + ".b64")
+              if not b64_path.is_file():
+                  sys.exit(f"missing {b64_path}")
+              data = base64.b64decode(b64_path.read_text())
+              if len(data) != size:
+                  sys.exit(f"{name} size {len(data)} != {size}")
+              pathlib.Path(name).write_bytes(data)
+              print(f"wrote {name} ({len(data)} bytes)")
+          PY
+
+      - name: Enable GitHub Pages from default branch root
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const params = {
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              build_type: "legacy",
+              source: { branch: "main", path: "/" }
+            };
+            try {
+              await github.rest.repos.createPagesSite(params);
+              console.log("Pages site created");
+            } catch (e) {
+              const status = e.status || (e.response && e.response.status);
+              if (status === 409) {
+                console.log("Pages already enabled; updating source");
+                await github.rest.repos.updateInformationAboutPagesSite(params);
+              } else {
+                console.error(e);
+                throw e;
+              }
+            }
+
+      - name: Commit decoded images and remove bootstrap files
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -f logo.jpg.b64 hero.jpg.b64
+          rm -f .github/workflows/bootstrap-pages.yml
+          rmdir .github/workflows 2>/dev/null || true
+          rmdir .github 2>/dev/null || true
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "Add website images (decoded) and remove bootstrap files"
+            git push
+          fi
