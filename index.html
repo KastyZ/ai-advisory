@@ -401,6 +401,24 @@ footer {
 </footer>
 
 <script>
+(function () {
+  if (new URLSearchParams(location.search).get('test') !== '1') return;
+  var sel = document.getElementById('tier');
+  if (!sel) return;
+  var opt = document.createElement('option');
+  opt.value = 'test';
+  opt.textContent = 'Test (internal) $1';
+  sel.appendChild(opt);
+  sel.value = 'test';
+  var form = document.getElementById('consult-form');
+  if (form) {
+    form.addEventListener('reset', function () {
+      sel.value = 'test';
+    });
+  }
+})();
+</script>
+<script>
 document.getElementById('consult-form').addEventListener('submit', async function(e) {
   e.preventDefault();
   const form = this;
