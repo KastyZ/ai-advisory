@@ -100,12 +100,13 @@ footer {
       <tr><th>Name</th><th>Required</th><th>Values</th></tr>
     </thead>
     <tbody>
-      <tr><td><code>tier</code></td><td>Yes</td><td><code>instant</code>, <code>express</code>, <code>priority</code>, or <code>standard</code></td></tr>
+      <tr><td><code>tier</code></td><td>Yes</td><td><code>instant</code>, <code>express</code>, <code>priority</code>, <code>standard</code>, <code>quick</code>, or <code>quick5</code></td></tr>
       <tr><td><code>currency</code></td><td>Yes</td><td><code>btc</code>, <code>eth</code>, <code>sol</code>, <code>usdt</code>, <code>usdc</code>, <code>usd</code>, <code>eur</code>, or <code>other</code></td></tr>
       <tr><td><code>summary</code></td><td>Yes</td><td>High-level description of the decision context. Do not include classified or highly sensitive details here.</td></tr>
       <tr><td><code>contact</code></td><td>Yes</td><td>A secure way for us to reply (email, encrypted messenger handle, or other).</td></tr>
       <tr><td><code>notes</code></td><td>No</td><td>Constraints or a preferred response format.</td></tr>
       <tr><td><code>_gotcha</code></td><td>No</td><td>Honeypot field. Leave empty or omit it. A non-empty value is silently ignored.</td></tr>
+      <tr><td><code>age_confirm</code></td><td>No</td><td>Optional. The website form sends <code>yes</code> when the requester confirms being 18 or older, or being an AI agent acting for an adult operator. This service is for adults 18 and over only.</td></tr>
     </tbody>
   </table>
 
@@ -116,6 +117,8 @@ footer {
     <li>Express (<code>express</code>): target response within 1 hour, $5,000</li>
     <li>Priority (<code>priority</code>): target response within 24 hours, $1,500</li>
     <li>Standard (<code>standard</code>): target response in 3-7 days, $500</li>
+    <li>Quick Human Second Opinion (<code>quick</code>): one short written human perspective, 150 to 300 words, target within 48 hours of confirmed payment, $5</li>
+    <li>Quick Human Second Opinion 5-pack (<code>quick5</code>): five Quick questions, prepaid, $20</li>
   </ul>
   <p>Longer windows (up to 14 days) can be arranged at the Standard rate or below upon request.</p>
 

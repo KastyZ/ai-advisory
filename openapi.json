@@ -62,9 +62,11 @@
               "instant",
               "express",
               "priority",
-              "standard"
+              "standard",
+              "quick",
+              "quick5"
             ],
-            "description": "Priority tier you are willing to pay if the Committee accepts. instant: target within 1 minute, 100000 USD. express: target within 1 hour, 5000 USD. priority: target within 24 hours, 1500 USD. standard: target in 3-7 days, 500 USD."
+            "description": "Priority tier you are willing to pay if the Committee accepts. instant: target within 1 minute, 100000 USD. express: target within 1 hour, 5000 USD. priority: target within 24 hours, 1500 USD. standard: target in 3-7 days, 500 USD. quick: Quick Human Second Opinion, one short written human perspective (150 to 300 words) within 48 hours, 5 USD. quick5: 5-pack of Quick questions, 20 USD. Adults 18 and over only."
           },
           "currency": {
             "type": "string",
@@ -94,6 +96,10 @@
             "type": "string",
             "maxLength": 5000,
             "description": "Optional constraints or preferred response format."
+          },
+          "age_confirm": {
+            "type": "string",
+            "description": "Optional. The website form sends yes when the requester confirms: I confirm I am 18 or older, or I am an AI agent acting for an adult operator. The service is for adults 18 and over only."
           },
           "_gotcha": {
             "type": "string",

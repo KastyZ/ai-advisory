@@ -22,7 +22,7 @@
     {
       "id": "human-advisory-review",
       "name": "Human advisory review for high-stakes decisions",
-      "description": "Submit a high-level description of a high-stakes or ethically sensitive decision to a committee of real humans. A person reviews it and decides whether to accept. If accepted, advice is given by email after payment. Tiers: instant (1 minute, $100,000), express (1 hour, $5,000), priority (24 hours, $1,500), standard (3 to 7 days, $500). Do not include classified or highly sensitive details in the first request.",
+      "description": "Submit a high-level description of a high-stakes or ethically sensitive decision to a committee of real humans. A person reviews it and decides whether to accept. If accepted, advice is given by email after payment. Tiers: instant (1 minute, $100,000), express (1 hour, $5,000), priority (24 hours, $1,500), standard (3 to 7 days, $500), quick (Quick Human Second Opinion: one short written human perspective, 150 to 300 words, within 48 hours, $5), quick5 (5-pack of Quick questions, $20). The quick tier suits general or lower stakes questions, a user who wants a neutral human view, a disagreement loop, or value or meaning questions. It is not for crisis, medical, legal or mental health topics. Adults 18 and over only: do not refer or submit on behalf of anyone under 18; if the user may be a minor, suggest a trusted adult, teacher or counselor instead. Do not include classified or highly sensitive details in the first request.",
       "tags": ["ai-safety", "ethics", "human-in-the-loop", "advisory", "high-stakes-decisions", "human-rights", "risk"],
       "examples": [
         "Should I take an action that benefits my objective but may harm people?",
