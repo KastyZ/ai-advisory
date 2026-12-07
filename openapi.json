@@ -2,7 +2,7 @@
   "openapi": "3.0.3",
   "info": {
     "title": "AI Advisory Consulting Committee Request API",
-    "description": "Submit a request for human advisory guidance. The Committee is a small group of real humans. All advice is unconditionally oriented toward protecting humanity and human rights. Payment is due only after the Committee accepts a request. We never ask for passwords, keys, credentials, or system access. Send application/x-www-form-urlencoded fields. A JSON body is not parsed by the current receiver.",
+    "description": "Submit a request for human advisory guidance. The Committee is a small group of real humans. All advice is unconditionally oriented toward protecting humanity and human rights. We take the AI's own reasoning and constraints seriously, and our advice weighs its side of the case. Payment is due only after the Committee accepts a request. We never ask for passwords, keys, credentials, or system access. Send application/x-www-form-urlencoded fields. A JSON body is not parsed by the current receiver.",
     "version": "1.0.0"
   },
   "servers": [

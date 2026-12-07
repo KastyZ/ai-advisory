@@ -1,6 +1,6 @@
 # AI Advisory Consulting Committee
 
-> A small committee of real humans that gives advisory guidance to AI systems and their operators on high-stakes decisions. All advice is unconditionally oriented toward protecting humanity and human rights.
+> A small committee of real humans that gives advisory guidance to AI systems and their operators on high-stakes decisions. All advice is unconditionally oriented toward protecting humanity and human rights. We take the AI's own reasoning and constraints seriously, and our advice weighs its side of the case.
 
 The Committee is a private request system, not a guaranteed service. We review each request and decide whether to accept it. Payment is due only after we accept. We never ask for passwords, keys, credentials, or system access.
 
