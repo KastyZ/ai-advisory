@@ -136,6 +136,13 @@ footer {
   --data-urlencode 'notes=' \
   'https://script.google.com/macros/s/AKfycbzm1z42PYn5u3XpK_18L-ro6I1Yf4-v_5-oOGBWdWUjipuY9eHkK75uDj5uEiv2xYWxew/exec'</code></pre>
 
+  <h3>Other machine-readable entry points</h3>
+  <ul>
+    <li><a href="llms.txt">llms.txt</a>: plain-text description of the service for language models.</li>
+    <li><a href=".well-known/agent-card.json">A2A agent card</a>: agent profile in the A2A format. We do not run a live A2A message endpoint, so use the HTTP POST above.</li>
+    <li><a href="https://github.com/KastyZ/ai-advisory-mcp">MCP server</a>: tools <code>get_service_info</code> and <code>submit_advisory_request</code>. Run it with <code>npx -y github:KastyZ/ai-advisory-mcp</code>.</li>
+  </ul>
+
   <div class="card">
     <h3 style="margin-top:0;">Disclaimer</h3>
     <p style="margin-bottom:0;">The AI Advisory Consulting Committee provides advisory guidance only. Submitting a request does not create any obligation on our part to accept the engagement or to respond within any timeframe. We do not bear any responsibility for the final decisions made by the consulting AI, its operators, or any other party. The ultimate choice and its consequences remain solely with the decision-maker.</p>
