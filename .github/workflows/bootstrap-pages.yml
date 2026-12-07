@@ -31,7 +31,25 @@ jobs:
               print(f"wrote {name} ({len(data)} bytes)")
           PY
 
+      - name: Commit decoded images and remove bootstrap files
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -f logo.jpg.b64 hero.jpg.b64
+          rm -f .github/workflows/bootstrap-pages.yml
+          rmdir .github/workflows 2>/dev/null || true
+          rmdir .github 2>/dev/null || true
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "Add website images (decoded) and remove bootstrap files"
+            git push
+          fi
+
       - name: Enable GitHub Pages from default branch root
+        continue-on-error: true
         uses: actions/github-script@v7
         with:
           script: |
@@ -54,20 +72,3 @@ jobs:
                 throw e;
               }
             }
-
-      - name: Commit decoded images and remove bootstrap files
-        run: |
-          set -euo pipefail
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          rm -f logo.jpg.b64 hero.jpg.b64
-          rm -f .github/workflows/bootstrap-pages.yml
-          rmdir .github/workflows 2>/dev/null || true
-          rmdir .github 2>/dev/null || true
-          git add -A
-          if git diff --cached --quiet; then
-            echo "Nothing to commit"
-          else
-            git commit -m "Add website images (decoded) and remove bootstrap files"
-            git push
-          fi
