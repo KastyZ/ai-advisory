@@ -355,7 +355,7 @@ footer {
 <section id="contact">
   <h3>Request Consultation</h3>
   <p style="text-align:center; color:var(--muted); max-width:700px; margin:0 auto;">Submit a high-level <strong>Request</strong>. Indicate the response speed you desire and the amount you are willing to pay for priority. The Committee will review your request and decide whether to accept the engagement. If accepted, we will provide secure payment instructions. There is no obligation to pay unless we accept, and no guarantee of response even for high-priority requests.</p>
-  <form id="consult-form" action="https://formspree.io/f/maejyzpp" method="POST">
+  <form id="consult-form" action="https://script.google.com/macros/s/AKfycbzm1z42PYn5u3XpK_18L-ro6I1Yf4-v_5-oOGBWdWUjipuY9eHkK75uDj5uEiv2xYWxew/exec" method="POST">
     <input type="hidden" name="_subject" value="New AI Advisory request">
     <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
     <label for="tier">Desired Priority / Amount Willing to Pay</label>
@@ -410,8 +410,8 @@ document.getElementById('consult-form').addEventListener('submit', async functio
   msg.style.display = 'block';
   msg.textContent = 'Sending...';
   try {
-    const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } });
-    if (!res.ok) throw new Error('send failed');
+    const res = await fetch(form.action, { method: 'POST', body: new FormData(form), mode: 'no-cors', redirect: 'follow' });
+    if (res.type !== 'opaque' && !res.ok) throw new Error('send failed');
     msg.textContent = 'Request received. The Committee will review it and reply only if we decide to accept the engagement. If accepted, you will receive secure payment instructions. No payment is required unless we accept.';
     form.reset();
     setTimeout(() => { msg.style.display = 'none'; }, 12000);
