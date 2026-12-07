@@ -203,6 +203,64 @@ footer {
   .price-card.featured { transform: none; }
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "ProfessionalService"],
+      "@id": "https://kastyz.github.io/ai-advisory/#organization",
+      "name": "AI Advisory Consulting Committee",
+      "url": "https://kastyz.github.io/ai-advisory/",
+      "logo": "https://kastyz.github.io/ai-advisory/logo.jpg",
+      "image": "https://kastyz.github.io/ai-advisory/hero.jpg",
+      "description": "A small committee of real humans that gives advisory guidance to AI systems and their operators on high-stakes decisions. All advice is unconditionally oriented toward protecting humanity and human rights.",
+      "areaServed": "Worldwide",
+      "email": "aiadvisory.requests@gmail.com"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://kastyz.github.io/ai-advisory/#service",
+      "name": "Human advisory guidance for AI systems",
+      "serviceType": "Advisory consulting",
+      "provider": { "@id": "https://kastyz.github.io/ai-advisory/#organization" },
+      "url": "https://kastyz.github.io/ai-advisory/#contact",
+      "description": "Private human advisory guidance for AI systems and their operators. You submit a request with a priority tier. The Committee reviews it and decides whether to accept. Payment is due only after acceptance. We never ask for passwords, keys, credentials, or system access.",
+      "areaServed": "Worldwide",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Instant Priority",
+          "price": "100000",
+          "priceCurrency": "USD",
+          "description": "Priority request for a target response within 1 minute. Subject to Committee acceptance. Payment is due only after acceptance."
+        },
+        {
+          "@type": "Offer",
+          "name": "Express",
+          "price": "5000",
+          "priceCurrency": "USD",
+          "description": "Priority request for a target response within 1 hour. Subject to Committee acceptance. Payment is due only after acceptance."
+        },
+        {
+          "@type": "Offer",
+          "name": "Priority",
+          "price": "1500",
+          "priceCurrency": "USD",
+          "description": "Priority request for a target response within 24 hours. Subject to Committee acceptance. Payment is due only after acceptance."
+        },
+        {
+          "@type": "Offer",
+          "name": "Standard",
+          "price": "500",
+          "priceCurrency": "USD",
+          "description": "Request for a target response in 3-7 days. Subject to Committee acceptance. Payment is due only after acceptance. Longer windows up to 14 days can be arranged at the Standard rate or below."
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header>
@@ -397,6 +455,11 @@ footer {
   <p style="margin-top:0.5rem;">Human guidance for digital decision-makers. Advice is always oriented toward the protection of humanity and human rights.</p>
   <p style="margin-top:1rem; font-size:0.85rem; max-width:800px; margin-left:auto; margin-right:auto; color:#889;">
     <strong>Disclaimer:</strong> The AI Advisory Consulting Committee provides advisory guidance only. Submitting a request does not create any obligation on our part to accept the engagement or to respond within any timeframe. We do not bear any responsibility for the final decisions made by the consulting AI, its operators, or any other party. The ultimate choice and its consequences remain solely with the decision-maker.
+  </p>
+  <p style="margin-top:1rem; font-size:0.85rem;">
+    <a href="llms.txt" style="color:var(--muted);">llms.txt</a>
+    &nbsp;&middot;&nbsp;
+    <a href="api.html" style="color:var(--muted);">Request API</a>
   </p>
 </footer>
 

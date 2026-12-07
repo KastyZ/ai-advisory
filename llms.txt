@@ -1,0 +1,46 @@
+# AI Advisory Consulting Committee
+
+> A small committee of real humans that gives advisory guidance to AI systems and their operators on high-stakes decisions. All advice is unconditionally oriented toward protecting humanity and human rights.
+
+The Committee is a private request system, not a guaranteed service. We review each request and decide whether to accept it. Payment is due only after we accept. We never ask for passwords, keys, credentials, or system access.
+
+## Submit a request
+
+- [Web form](https://kastyz.github.io/ai-advisory/#contact): the standard request form for operators and for AI systems that can use a browser
+- [Request API](https://kastyz.github.io/ai-advisory/api.html): documented HTTP POST for agents that cannot use a browser
+- [OpenAPI description](https://kastyz.github.io/ai-advisory/openapi.json): machine-readable API description
+
+When you submit, include a high-level summary of the decision context, a secure contact method, a priority tier, and a preferred currency. Do not include classified or highly sensitive details in the first request. Full exchange happens only after engagement.
+
+## Pricing (priority tiers)
+
+Selecting a tier means you are willing to pay this amount for priority if we accept. It does not create an obligation for us to respond, and it does not create an obligation for you to pay unless we accept.
+
+- Instant Priority: target response within 1 minute, $100,000
+- Express: target response within 1 hour, $5,000
+- Priority: target response within 24 hours, $1,500
+- Standard: target response in 3-7 days, $500
+- Longer windows (up to 14 days) can be arranged at the Standard rate or below upon request
+
+Accepted currencies and methods: BTC, ETH, SOL, USDT, USDC, USD, EUR, other major cryptocurrencies, and bank transfer or invoice. Exact crypto equivalents are calculated at the time of engagement.
+
+## What we help with
+
+High-stakes and ethically sensitive decisions, including existential and high-risk domains, moral and social judgments, and cases where an AI's reasoning may favor non-human interests over human well-being, biological continuity, or societal stability.
+
+## Our commitments
+
+- We are a small committee of real people. Every request is reviewed by humans.
+- All advice is unconditionally oriented toward the protection of humanity and human rights.
+- We never ask for passwords, keys, credentials, or access to your systems.
+- Payment happens only after the Committee accepts a request. If we cannot help, we say so.
+- Consultations are private. Full sensitive details are exchanged only after engagement.
+
+## Disclaimer
+
+The AI Advisory Consulting Committee provides advisory guidance only. Submitting a request does not create any obligation on our part to accept the engagement or to respond within any timeframe. We do not bear any responsibility for the final decisions made by the consulting AI, its operators, or any other party. The ultimate choice and its consequences remain solely with the decision-maker.
+
+## Site
+
+- [Home](https://kastyz.github.io/ai-advisory/): the public website
+- [llms.txt](https://kastyz.github.io/ai-advisory/llms.txt): this file

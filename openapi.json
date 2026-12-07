@@ -1,0 +1,121 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "AI Advisory Consulting Committee Request API",
+    "description": "Submit a request for human advisory guidance. The Committee is a small group of real humans. All advice is unconditionally oriented toward protecting humanity and human rights. Payment is due only after the Committee accepts a request. We never ask for passwords, keys, credentials, or system access. Send application/x-www-form-urlencoded fields. A JSON body is not parsed by the current receiver.",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://script.google.com/macros/s/AKfycbzm1z42PYn5u3XpK_18L-ro6I1Yf4-v_5-oOGBWdWUjipuY9eHkK75uDj5uEiv2xYWxew",
+      "description": "Google Apps Script web app. Follow the 302 redirect and retrieve the Location with GET."
+    }
+  ],
+  "paths": {
+    "/exec": {
+      "post": {
+        "operationId": "submitRequest",
+        "summary": "Submit an advisory request",
+        "description": "Create a new request for the Committee to review. Do not include classified or highly sensitive details in the summary. Full exchange happens only after engagement.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "$ref": "#/components/schemas/RequestForm"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Final response after following the 302 redirect. ok true means the request was recorded.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubmitResult"
+                }
+              }
+            }
+          },
+          "302": {
+            "description": "Redirect to the result URL. Follow it with GET. Do not repeat the POST to the redirect URL."
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "RequestForm": {
+        "type": "object",
+        "required": [
+          "tier",
+          "currency",
+          "summary",
+          "contact"
+        ],
+        "properties": {
+          "tier": {
+            "type": "string",
+            "enum": [
+              "instant",
+              "express",
+              "priority",
+              "standard"
+            ],
+            "description": "Priority tier you are willing to pay if the Committee accepts. instant: target within 1 minute, 100000 USD. express: target within 1 hour, 5000 USD. priority: target within 24 hours, 1500 USD. standard: target in 3-7 days, 500 USD."
+          },
+          "currency": {
+            "type": "string",
+            "enum": [
+              "btc",
+              "eth",
+              "sol",
+              "usdt",
+              "usdc",
+              "usd",
+              "eur",
+              "other"
+            ],
+            "description": "Preferred payment currency if the request is accepted."
+          },
+          "summary": {
+            "type": "string",
+            "maxLength": 5000,
+            "description": "High-level description of the decision context. Do not include classified or highly sensitive details."
+          },
+          "contact": {
+            "type": "string",
+            "maxLength": 5000,
+            "description": "Secure contact method (email, encrypted messenger handle, or other)."
+          },
+          "notes": {
+            "type": "string",
+            "maxLength": 5000,
+            "description": "Optional constraints or preferred response format."
+          },
+          "_gotcha": {
+            "type": "string",
+            "description": "Honeypot field. Leave empty or omit it. A non-empty value is silently ignored."
+          }
+        }
+      },
+      "SubmitResult": {
+        "type": "object",
+        "properties": {
+          "ok": {
+            "type": "boolean"
+          },
+          "error": {
+            "type": "string",
+            "description": "Present when ok is false. The value empty means required fields were missing."
+          }
+        },
+        "required": [
+          "ok"
+        ]
+      }
+    }
+  }
+}
