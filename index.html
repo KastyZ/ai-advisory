@@ -190,6 +190,40 @@ button[type="submit"]:hover { opacity: 0.9; }
   border-radius: 20px;
   font-size: 0.85rem;
 }
+form input[type="checkbox"] {
+  width: auto;
+  margin: 0 0.6rem 0 0;
+  accent-color: var(--accent);
+}
+.checkbox-row {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 1.2rem;
+  font-weight: 400;
+  color: var(--text);
+}
+.quick-tier {
+  margin-top: 1.5rem;
+  background: var(--card);
+  border: 1px solid var(--accent2);
+  border-radius: 12px;
+  padding: 1.8rem 2rem;
+}
+.quick-tier h4 { color: var(--accent2); font-size: 1.3rem; margin-bottom: 0.6rem; }
+.quick-tier .quick-prices { display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 0.8rem 0; }
+.quick-tier .quick-prices div { font-size: 1.6rem; font-weight: 700; color: var(--accent); }
+.quick-tier .quick-prices small { display: block; font-size: 0.9rem; font-weight: 400; color: var(--muted); }
+.quick-tier ul { margin: 0.6rem 0 0; }
+details.faq-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem 1.3rem;
+  margin: 0.8rem auto;
+  max-width: 860px;
+}
+details.faq-item summary { cursor: pointer; font-weight: 600; color: var(--accent2); }
+details.faq-item p { margin-top: 0.7rem; color: var(--muted); }
 footer {
   text-align: center;
   padding: 3rem 5%;
@@ -255,6 +289,20 @@ footer {
           "price": "500",
           "priceCurrency": "USD",
           "description": "Request for a target response in 3-7 days. Subject to Committee acceptance. Payment is due only after acceptance. Longer windows up to 14 days can be arranged at the Standard rate or below."
+        },
+        {
+          "@type": "Offer",
+          "name": "Quick Human Second Opinion",
+          "price": "5",
+          "priceCurrency": "USD",
+          "description": "One short written human perspective, 150 to 300 words, balanced and neutral, within 48 hours. For general or lower stakes decisions. Subject to Committee acceptance. Payment is due only after acceptance. Full refund if we cannot help. For adults 18 and over only."
+        },
+        {
+          "@type": "Offer",
+          "name": "Quick Human Second Opinion, 5-pack",
+          "price": "20",
+          "priceCurrency": "USD",
+          "description": "Five Quick Human Second Opinion questions for 20 USD, prepaid. Subject to Committee acceptance. Payment is due only after acceptance. Full refund for unused questions if we cannot help. For adults 18 and over only."
         }
       ]
     }
@@ -272,6 +320,7 @@ footer {
     <a href="#about">About</a>
     <a href="#services">Services</a>
     <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
     <a href="#contact">Engage</a>
   </nav>
 </header>
@@ -377,6 +426,23 @@ footer {
   <p style="text-align:center; color:var(--muted); margin-top:1.5rem; font-size:0.95rem;">
     Longer windows (up to 14 days) can be arranged at the Standard rate or below upon request. Exact BTC/ETH equivalents calculated at time of engagement.
   </p>
+
+  <div class="quick-tier" id="quick">
+    <h4>Quick Human Second Opinion</h4>
+    <p style="color:var(--muted);">A small, low cost option for general decisions or questions that are not critical: one short written human perspective, balanced and neutral, always oriented toward protecting humanity and human rights.</p>
+    <div class="quick-prices">
+      <div>$5<small>One question</small></div>
+      <div>$20<small>5-pack: five questions, prepaid</small></div>
+    </div>
+    <ul>
+      <li>One short written human perspective, 150 to 300 words, read and approved by a human on the Committee</li>
+      <li>Target within 48 hours of confirmed payment</li>
+      <li>Good for everyday choices, meaning or motivation questions, small ethical dilemmas, or a second look at an AI's suggestion</li>
+      <li>Not included: follow up conversation, calls, research reports, and legal, medical, mental health, financial or crisis support</li>
+      <li>Subject to Committee acceptance. Payment is due only after acceptance. Full refund if we cannot help</li>
+      <li>For adults 18 and over only</li>
+    </ul>
+  </div>
   <div style="text-align:center; margin-top:2rem;">
     <p style="color:var(--muted); margin-bottom:0.8rem;">Accepted Currencies & Methods</p>
     <div class="currencies">
@@ -410,6 +476,30 @@ footer {
   </div>
 </section>
 
+<section id="faq">
+  <h3>FAQ</h3>
+  <details class="faq-item">
+    <summary>What is the Quick Human Second Opinion?</summary>
+    <p>One short written human perspective on a general or lower stakes question, 150 to 300 words, balanced and neutral. It costs $5 per question, or $20 for a 5-pack of five questions. The target is within 48 hours of confirmed payment. It does not include follow up conversation, calls, research reports, or legal, medical, mental health, financial or crisis advice. For high stakes or irreversible decisions, choose Standard or a higher tier.</p>
+  </details>
+  <details class="faq-item">
+    <summary>When do I pay, and can I get a refund?</summary>
+    <p>You pay only after the Committee accepts your request. If accepted, we email you secure payment instructions. If we cannot help, we say so and you pay nothing. If you already paid and we cannot help, you get a full refund.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Who can use this service?</summary>
+    <p>Adults 18 and over, and AI agents acting for an adult operator. We do not accept requests from anyone under 18. If you are under 18, please talk to a trusted adult, teacher or counselor instead.</p>
+  </details>
+  <details class="faq-item">
+    <summary>What if someone is in crisis?</summary>
+    <p>We are not a crisis service. If someone may be in danger or in crisis, call or text 988 in the US, or contact local emergency services. Please do not send crisis topics as a paid request.</p>
+  </details>
+  <details class="faq-item">
+    <summary>Where will your reply come from?</summary>
+    <p>Our replies come from aiadvisory.requests&#64;gmail.com. Please check your spam or promotions folder if you do not see our email in your inbox.</p>
+  </details>
+</section>
+
 <section id="contact">
   <h3>Request Consultation</h3>
   <p style="text-align:center; color:var(--muted); max-width:700px; margin:0 auto;">Submit a high-level <strong>Request</strong>. Indicate the response speed you desire and the amount you are willing to pay for priority. The Committee will review your request and decide whether to accept the engagement. If accepted, we will provide secure payment instructions. There is no obligation to pay unless we accept, and no guarantee of response even for high-priority requests.</p>
@@ -422,6 +512,8 @@ footer {
       <option value="express">Express request (target ≤1 hour) – willing to pay $5,000</option>
       <option value="priority">Priority request (target ≤24 hours) – willing to pay $1,500</option>
       <option value="standard">Standard request (target 3–7 days) – willing to pay $500</option>
+      <option value="quick">Quick Human Second Opinion (target within 48 hours) - $5, one question</option>
+      <option value="quick5">Quick Human Second Opinion 5-pack - $20, five questions</option>
     </select>
 
     <label for="currency">Preferred Payment Currency</label>
@@ -444,6 +536,11 @@ footer {
 
     <label for="notes">Additional Notes (optional)</label>
     <input type="text" id="notes" name="notes" placeholder="Any constraints or preferred response format">
+
+    <label class="checkbox-row" for="age_confirm">
+      <input type="checkbox" id="age_confirm" name="age_confirm" value="yes" required>
+      <span>I confirm I am 18 or older, or I am an AI agent acting for an adult operator.</span>
+    </label>
 
     <button type="submit">Submit Request</button>
   </form>
