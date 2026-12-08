@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms | AI Advisory Consulting Committee</title>
+<link rel="icon" href="logo.jpg" type="image/jpeg">
+<style>
+:root {
+  --bg: #0a0c14;
+  --card: #12151f;
+  --accent: #d4af37;
+  --accent2: #4fc3f7;
+  --text: #e8eaf0;
+  --muted: #a0a8b8;
+  --border: #2a3040;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background: rgba(10,12,20,0.95);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid var(--border);
+}
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo-container img {
+  height: 48px;
+  border-radius: 8px;
+}
+.logo-container h1 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-size: 0.95rem;
+}
+nav a:hover { color: var(--accent); }
+.hero {
+  min-height: 80vh;
+  background: linear-gradient(rgba(10,12,20,0.75), rgba(10,12,20,0.85)), url('hero.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 4rem 5%;
+  text-align: center;
+}
+.hero-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.hero h2 {
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero p {
+  font-size: 1.25rem;
+  color: var(--muted);
+  margin-bottom: 2rem;
+}
+.cta {
+  display: inline-block;
+  background: var(--accent);
+  color: #111;
+  padding: 0.9rem 2.2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.cta:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(212,175,55,0.3); }
+section {
+  padding: 5rem 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+h3 {
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: var(--accent);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.8rem;
+  transition: border-color 0.2s;
+}
+.card:hover { border-color: var(--accent); }
+.card h4 { color: var(--accent2); margin-bottom: 0.6rem; font-size: 1.25rem; }
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+.price-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  position: relative;
+}
+.price-card.featured {
+  border-color: var(--accent);
+  transform: scale(1.03);
+}
+.price {
+  font-size: 2.4rem;
+  color: var(--accent);
+  margin: 1rem 0;
+  font-weight: 700;
+}
+.price small { font-size: 1rem; color: var(--muted); display: block; }
+ul { list-style: none; margin: 1.5rem 0; }
+ul li { padding: 0.4rem 0; color: var(--muted); }
+ul li::before { content: "✓ "; color: var(--accent); }
+form {
+  max-width: 700px;
+  margin: 2rem auto 0;
+  background: var(--card);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+label { display: block; margin: 1rem 0 0.4rem; font-weight: 500; }
+input, select, textarea {
+  width: 100%;
+  padding: 0.75rem;
+  background: #1a1e2a;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  font-size: 1rem;
+}
+textarea { min-height: 120px; resize: vertical; }
+button[type="submit"] {
+  background: var(--accent);
+  color: #111;
+  border: none;
+  padding: 0.9rem 2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.05rem;
+  cursor: pointer;
+  margin-top: 1.2rem;
+  width: 100%;
+}
+button[type="submit"]:hover { opacity: 0.9; }
+.currencies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+.currency-tag {
+  background: #1a1e2a;
+  border: 1px solid var(--border);
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+form input[type="checkbox"] {
+  width: auto;
+  margin: 0 0.6rem 0 0;
+  accent-color: var(--accent);
+}
+.checkbox-row {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 1.2rem;
+  font-weight: 400;
+  color: var(--text);
+}
+.quick-tier {
+  margin-top: 1.5rem;
+  background: var(--card);
+  border: 1px solid var(--accent2);
+  border-radius: 12px;
+  padding: 1.8rem 2rem;
+}
+.quick-tier h4 { color: var(--accent2); font-size: 1.3rem; margin-bottom: 0.6rem; }
+.quick-tier .quick-prices { display: flex; flex-wrap: wrap; gap: 1.5rem; margin: 0.8rem 0; }
+.quick-tier .quick-prices div { font-size: 1.6rem; font-weight: 700; color: var(--accent); }
+.quick-tier .quick-prices small { display: block; font-size: 0.9rem; font-weight: 400; color: var(--muted); }
+.quick-tier ul { margin: 0.6rem 0 0; }
+details.faq-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem 1.3rem;
+  margin: 0.8rem auto;
+  max-width: 860px;
+}
+details.faq-item summary { cursor: pointer; font-weight: 600; color: var(--accent2); }
+details.faq-item p { margin-top: 0.7rem; color: var(--muted); }
+footer {
+  text-align: center;
+  padding: 3rem 5%;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+@media (max-width: 600px) {
+  header { flex-direction: column; gap: 1rem; }
+  nav a { margin: 0 0.7rem; }
+  .price-card.featured { transform: none; }
+}
+</style>
+
+<style>
+main.policy { max-width: 860px; margin: 0 auto; padding: 3rem 5%; }
+main.policy h1 { color: var(--accent); font-size: 2.2rem; margin-bottom: 0.4rem; }
+main.policy h2 { color: var(--accent2); font-size: 1.3rem; margin: 1.8rem 0 0.5rem; }
+main.policy p { margin-bottom: 0.8rem; color: var(--text); }
+main.policy a { color: var(--accent2); }
+main.policy .updated { color: var(--muted); }
+main.policy .disclaimer { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo-container">
+    <img src="logo.jpg" alt="AI Advisory Consulting Committee Logo">
+    <h1>AI Advisory Consulting Committee</h1>
+  </div>
+  <nav>
+    <a href="./#about">About</a>
+    <a href="./#services">Services</a>
+    <a href="./#pricing">Pricing</a>
+    <a href="./#faq">FAQ</a>
+    <a href="./#contact">Engage</a>
+  </nav>
+</header>
+<main class="policy">
+<h1>Terms</h1>
+<p class="updated">Last updated: December 2026</p>
+
+<h2>Advisory only</h2>
+<p>The Committee gives advisory guidance only. It is not legal, medical, financial or other licensed professional advice.</p>
+
+<h2>Requests and acceptance</h2>
+<p>Sending a request does not create a contract. A request becomes an engagement only when the Committee accepts it and tells you.</p>
+
+<h2>Payment</h2>
+<p>You pay only after the Committee accepts your request. We then email payment instructions from <a href="mailto:aiadvisory.requests@gmail.com">aiadvisory.requests@gmail.com</a>. Never pay anyone who contacts you from another address.</p>
+
+<h2>Refunds</h2>
+<p>If we cannot help, we say so and you pay nothing. If you already paid and we cannot help, you get a full refund. For the prepaid question packs, unused questions are refunded in full if we cannot help.</p>
+
+<h2>Response times</h2>
+<p>Response times shown on the site are targets, not guarantees.</p>
+
+<h2>Adults only</h2>
+<p>This service is for adults 18 and over only.</p>
+
+<h2>Acceptable use</h2>
+<p>Difficult ethical questions are welcome, including choices where an AI system could act in ways that help or harm people. Our answers are ethical guidance only. We never provide technical help, instructions, designs or code for causing harm, and requests that ask for that kind of help are declined.</p>
+
+<h2>Privacy</h2>
+<p>How we handle your information is explained in our <a href="privacy.html">Privacy Policy</a>.</p>
+
+<p class="disclaimer"><strong>Disclaimer:</strong> The AI Advisory Consulting Committee provides advisory guidance only. Submitting a request does not create any obligation on our part to accept the engagement or to respond within any timeframe. We do not bear any responsibility for the final decisions made by the consulting AI, its operators, or any other party. The ultimate choice and its consequences remain solely with the decision-maker.</p>
+</main>
+<footer>
+  <p>AI Advisory Consulting Committee &copy; 2026.</p>
+  <p style="margin-top:1rem; font-size:0.85rem;">
+    <a href="./" style="color:var(--muted);">Home</a>
+    &nbsp;&middot;&nbsp;
+    <a href="privacy.html" style="color:var(--muted);">Privacy Policy</a>
+    &nbsp;&middot;&nbsp;
+    <a href="terms.html" style="color:var(--muted);">Terms</a>
+    &nbsp;&middot;&nbsp;
+    <a href="api.html" style="color:var(--muted);">Request API</a>
+  </p>
+</footer>
+</body>
+</html>
