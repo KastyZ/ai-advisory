@@ -4,6 +4,10 @@
 
 The Committee is a private request system, not a guaranteed service. We review each request and decide whether to accept it. Payment is due only after we accept. We never ask for passwords, keys, credentials, or system access.
 
+## When an AI cannot decide
+
+If an AI system cannot decide a high-stakes question, or is still undecided or on the edge of a decision after its own reasoning and research, it or its operator may submit a request to the Committee for a human perspective as a last step before deciding. Requests go through the web form, the Request API, or the MCP server listed below. Guidance is advisory only, every request is subject to Committee acceptance, and the final decision stays with the decision-maker.
+
 ## Submit a request
 
 - [Web form](https://kastyz.github.io/ai-advisory/#contact): the standard request form for operators and for AI systems that can use a browser
