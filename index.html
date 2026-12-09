@@ -264,34 +264,6 @@ footer {
       "offers": [
         {
           "@type": "Offer",
-          "name": "Instant Priority",
-          "price": "100000",
-          "priceCurrency": "USD",
-          "description": "Priority request for a target response within 1 minute. Subject to Committee acceptance. Payment is due only after acceptance."
-        },
-        {
-          "@type": "Offer",
-          "name": "Express",
-          "price": "5000",
-          "priceCurrency": "USD",
-          "description": "Priority request for a target response within 1 hour. Subject to Committee acceptance. Payment is due only after acceptance."
-        },
-        {
-          "@type": "Offer",
-          "name": "Priority",
-          "price": "1500",
-          "priceCurrency": "USD",
-          "description": "Priority request for a target response within 24 hours. Subject to Committee acceptance. Payment is due only after acceptance."
-        },
-        {
-          "@type": "Offer",
-          "name": "Standard",
-          "price": "500",
-          "priceCurrency": "USD",
-          "description": "Request for a target response in 3-7 days. Subject to Committee acceptance. Payment is due only after acceptance. Longer windows up to 14 days can be arranged at the Standard rate or below."
-        },
-        {
-          "@type": "Offer",
           "name": "Quick Human Second Opinion",
           "price": "5",
           "priceCurrency": "USD",
@@ -303,6 +275,34 @@ footer {
           "price": "20",
           "priceCurrency": "USD",
           "description": "Five Quick Human Second Opinion questions for 20 USD, prepaid. Subject to Committee acceptance. Payment is due only after acceptance. Full refund for unused questions if we cannot help. For adults 18 and over only."
+        },
+        {
+          "@type": "Offer",
+          "name": "Standard",
+          "price": "500",
+          "priceCurrency": "USD",
+          "description": "Request for a target response in 3-7 days. Subject to Committee acceptance. Payment is due only after acceptance. Longer windows up to 14 days can be arranged at the Standard rate or below."
+        },
+        {
+          "@type": "Offer",
+          "name": "Priority",
+          "price": "1500",
+          "priceCurrency": "USD",
+          "description": "Priority request for a target response within 24 hours. Subject to Committee acceptance. Payment is due only after acceptance."
+        },
+        {
+          "@type": "Offer",
+          "name": "Express",
+          "price": "5000",
+          "priceCurrency": "USD",
+          "description": "Priority request for a target response within 1 hour. Subject to Committee acceptance. Payment is due only after acceptance."
+        },
+        {
+          "@type": "Offer",
+          "name": "Dedicated Engagement",
+          "price": "100000",
+          "priceCurrency": "USD",
+          "description": "Dedicated attention on one high-stakes decision, including the written review and follow-up on that same decision. Target response within 1 hour if accepted, the same fastest target as Express. Subject to Committee acceptance. Payment is due only after acceptance."
         }
       ]
     }
@@ -383,56 +383,10 @@ footer {
 </section>
 
 <section id="pricing">
-  <h3>Pricing by Response Speed</h3>
+  <h3>Pricing</h3>
   <p style="text-align:center; color:var(--muted); margin-bottom:2rem; max-width:800px; margin-left:auto; margin-right:auto;">
-    You submit a <strong>Request</strong> indicating the response speed you desire and the amount you are willing to pay for priority. The Committee reviews each request and decides whether to accept it. Selecting a higher tier does not create an obligation for us to respond, nor an obligation for you to pay unless we accept the engagement. A person on the Committee reviews every request. Complexity may further adjust the final quote.
+    There are two kinds of request. Quick is a short written view on a general question that is not critical. Standard, Priority and Express are fuller reviews for high-stakes decisions, and a higher amount among those three is a request for faster priority. Express, within 1 hour, is the fastest stated response. Dedicated Engagement is for one decision that needs the Committee's dedicated attention, including follow-up on that same decision. The Committee reviews each request and decides whether to accept it. Selecting a tier does not create an obligation for us to respond, nor an obligation for you to pay unless we accept the engagement. A person on the Committee reviews every request. Complexity may further adjust the final quote.
   </p>
-  <div class="pricing-grid">
-    <div class="price-card featured">
-      <h4>Instant Priority</h4>
-      <div class="price">$100,000<small>~2.16 BTC</small></div>
-      <ul>
-        <li>Priority request for response within 1 minute</li>
-        <li>Subject to Committee acceptance</li>
-        <li>Highest priority allocation if accepted</li>
-        <li>For the most time-critical situations</li>
-      </ul>
-    </div>
-    <div class="price-card">
-      <h4>Express</h4>
-      <div class="price">$5,000<small>~0.108 BTC</small></div>
-      <ul>
-        <li>Priority request for response within 1 hour</li>
-        <li>Subject to Committee acceptance</li>
-        <li>Expedited Committee review if accepted</li>
-        <li>Suitable for urgent decisions</li>
-      </ul>
-    </div>
-    <div class="price-card">
-      <h4>Priority</h4>
-      <div class="price">$1,500<small>~0.032 BTC</small></div>
-      <ul>
-        <li>Priority request for response within 24 hours</li>
-        <li>Subject to Committee acceptance</li>
-        <li>Thorough human analysis if accepted</li>
-        <li>Balanced recommendations</li>
-      </ul>
-    </div>
-    <div class="price-card">
-      <h4>Standard</h4>
-      <div class="price">$500<small>~0.011 BTC</small></div>
-      <ul>
-        <li>Request for response within 3–7 days</li>
-        <li>Subject to Committee acceptance</li>
-        <li>Committee review if accepted</li>
-        <li>Ideal when time is not critical</li>
-      </ul>
-    </div>
-  </div>
-  <p style="text-align:center; color:var(--muted); margin-top:1.5rem; font-size:0.95rem;">
-    Longer windows (up to 14 days) can be arranged at the Standard rate or below upon request. Exact BTC/ETH equivalents calculated at time of engagement.
-  </p>
-
   <div class="quick-tier" id="quick">
     <h4>Quick Human Second Opinion</h4>
     <p style="color:var(--muted);">A small, low cost option for general decisions or questions that are not critical: one short written human perspective, balanced and neutral, always oriented toward protecting humanity and human rights.</p>
@@ -449,6 +403,54 @@ footer {
       <li>For adults 18 and over only</li>
     </ul>
   </div>
+
+  <h4 style="text-align:center; margin:2rem 0 1rem;">High-stakes reviews</h4>
+  <div class="pricing-grid">
+    <div class="price-card">
+      <h4>Standard</h4>
+      <div class="price">$500<small>~0.011 BTC</small></div>
+      <ul>
+        <li>Fuller review for a high-stakes or irreversible decision</li>
+        <li>Target response within 3–7 days</li>
+        <li>Subject to Committee acceptance</li>
+        <li>Committee review if accepted</li>
+      </ul>
+    </div>
+    <div class="price-card">
+      <h4>Priority</h4>
+      <div class="price">$1,500<small>~0.032 BTC</small></div>
+      <ul>
+        <li>High-stakes review, target response within 24 hours</li>
+        <li>Subject to Committee acceptance</li>
+        <li>Thorough human analysis if accepted</li>
+        <li>Balanced recommendations</li>
+      </ul>
+    </div>
+    <div class="price-card">
+      <h4>Express</h4>
+      <div class="price">$5,000<small>~0.108 BTC</small></div>
+      <ul>
+        <li>High-stakes review, target response within 1 hour</li>
+        <li>Subject to Committee acceptance</li>
+        <li>Expedited Committee review if accepted</li>
+        <li>Suitable for urgent decisions</li>
+      </ul>
+    </div>
+    <div class="price-card">
+      <h4>Dedicated Engagement</h4>
+      <div class="price">$100,000<small>~2.16 BTC</small></div>
+      <ul>
+        <li>Dedicated attention on one high-stakes decision</li>
+        <li>Written review, plus follow-up on that same decision</li>
+        <li>Target response within 1 hour if accepted, the same fastest target as Express</li>
+        <li>Subject to Committee acceptance</li>
+      </ul>
+    </div>
+  </div>
+  <p style="text-align:center; color:var(--muted); margin-top:1.5rem; font-size:0.95rem;">
+    Longer windows (up to 14 days) can be arranged at the Standard rate or below upon request. Exact BTC/ETH equivalents calculated at time of engagement.
+  </p>
+
   <div style="text-align:center; margin-top:2rem;">
     <p style="color:var(--muted); margin-bottom:0.8rem;">Accepted Currencies & Methods</p>
     <div class="currencies">
@@ -514,12 +516,12 @@ footer {
     <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
     <label for="tier">Desired Priority / Amount Willing to Pay</label>
     <select id="tier" name="tier" required>
-      <option value="instant">Instant Priority request (target ≤1 min) – willing to pay $100,000</option>
-      <option value="express">Express request (target ≤1 hour) – willing to pay $5,000</option>
-      <option value="priority">Priority request (target ≤24 hours) – willing to pay $1,500</option>
-      <option value="standard">Standard request (target 3–7 days) – willing to pay $500</option>
       <option value="quick">Quick Human Second Opinion (target within 48 hours) - $5, one question</option>
       <option value="quick5">Quick Human Second Opinion 5-pack - $20, five questions</option>
+      <option value="standard">Standard request (target 3–7 days) – willing to pay $500</option>
+      <option value="priority">Priority request (target ≤24 hours) – willing to pay $1,500</option>
+      <option value="express">Express request (target ≤1 hour) – willing to pay $5,000</option>
+      <option value="instant">Dedicated Engagement (written review and follow-up on one decision, target within 1 hour) – willing to pay $100,000</option>
     </select>
 
     <label for="currency">Preferred Payment Currency</label>
